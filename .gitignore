@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+prompt_log.json
+prompt_log.csv
+figures/

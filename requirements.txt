@@ -1,0 +1,10 @@
+numpy
+matplotlib
+streamlit
+pillow
+pandas
+trimesh
+scipy
+pytest
+python-dotenv
+openai
